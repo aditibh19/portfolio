@@ -1,0 +1,236 @@
+[
+  {
+    "title": "Road Accident Pattern Discovery",
+    "description": "For this academic team project, I explored UK road accident records and visualized how crashes varied by time, weather and road conditions.",
+    "tech": [
+      "Exploratory data analysis",
+      "Data visualization"
+    ],
+    "image": "/projects/road.webp",
+    "alt": "Driving on the road",
+    "imageType": "Photograph"
+  },
+  {
+    "title": "Relay Ambulance Dispatch",
+    "description": "Coordinate simulated calls, crews and hospital capacity across four dashboards. Redis prioritizes cardiac cases and claims the nearest available unit within 50 km. Socket.IO streams crew locations to a Leaflet map.",
+    "tech": [
+      "System design",
+      "Redis",
+      "Lua",
+      "Node.js",
+      "React",
+      "Socket.IO",
+      "JWT",
+      "Leaflet",
+      "Docker Compose"
+    ],
+    "image": "/projects/relay.webp"
+  },
+  {
+    "title": "AgentCart",
+    "repoUrl": "https://github.com/aditibh19/Agentcart",
+    "description": "Try a purchase negotiation between simulated buyer and merchant agents. Merchant rules cap discounts and gate checkout.",
+    "tech": [
+      "TypeScript",
+      "React",
+      "Node.js"
+    ],
+    "image": "/projects/agentcart.webp",
+    "alt": "A shopper making a payment",
+    "imageType": "Photograph"
+  },
+  {
+    "title": "AI Chat Bot",
+    "description": "Chat with a language model and reopen earlier conversations stored in MongoDB.",
+    "tech": [
+      "React",
+      "Node.js",
+      "Express",
+      "MongoDB"
+    ],
+    "repoUrl": "https://github.com/aditibh19/AI-Chat-Bot",
+    "image": "/projects/ai-chatbot.png"
+  },
+  {
+    "title": "CauseConnect",
+    "description": "Explore fundraising campaigns and walk through campaign creation and donation screens in a React frontend.",
+    "tech": [
+      "React",
+      "Vite",
+      "Mantine"
+    ],
+    "repoUrl": "https://github.com/aditibh19/causeconnect",
+    "image": "/projects/causeconnect.png",
+    "liveUrl": "https://causeconnect-black.vercel.app"
+  },
+  {
+    "title": "Developer portfolio",
+    "description": "The site you are reading. React presents the project collection and an Express API accepts contact messages.",
+    "tech": [
+      "React",
+      "Express",
+      "MongoDB"
+    ],
+    "repoUrl": "https://github.com/aditibh19/portfolio",
+    "image": "/projects/portfolio.webp"
+  },
+  {
+    "title": "eFoods",
+    "description": "Order from a restaurant menu and review past orders. The admin dashboard manages menus and orders backed by PostgreSQL.",
+    "tech": [
+      "React",
+      "TypeScript",
+      "Express.js",
+      "PostgreSQL"
+    ],
+    "repoUrl": "https://github.com/aditibh19/e-foods",
+    "image": "/projects/efoods.png",
+    "liveUrl": "https://e-foods-efoods.vercel.app"
+  },
+  {
+    "title": "eFoods Microservices",
+    "description": "Customers order meals while restaurant staff and delivery drivers manage fulfillment through separate services.",
+    "tech": [
+      "React",
+      "Express",
+      "MongoDB",
+      "Docker"
+    ],
+    "repoUrl": "https://github.com/aditibh19/efoods",
+    "image": "/projects/food.png"
+  },
+  {
+    "title": "GoCars",
+    "description": "List used cars and browse vehicles by location in a car marketplace.",
+    "tech": [
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "EJS"
+    ],
+    "repoUrl": "https://github.com/aditibh19/GO-CAR",
+    "image": "/projects/gocar.png"
+  },
+  {
+    "title": "House Rent Prediction",
+    "description": "Estimate monthly rent from a home’s size, furnishing and location, then compare the estimate with the local median.",
+    "tech": [
+      "Python",
+      "Flask",
+      "pandas",
+      "scikit-learn"
+    ],
+    "repoUrl": "https://github.com/aditibh19/House-Rent",
+    "image": "/projects/rent.webp"
+  },
+  {
+    "title": "PDF Heading Extractor",
+    "description": "Turn a PDF into a JSON outline. Font size, weight and page position help distinguish headings from body text.",
+    "tech": [
+      "Python",
+      "pdfplumber",
+      "Docker"
+    ],
+    "repoUrl": "https://github.com/aditibh19/challenge_1a",
+    "image": "/projects/pdf.webp",
+    "alt": "Documents on a desk",
+    "imageType": "Photograph"
+  },
+  {
+    "title": "Persona-Driven Document Intelligence",
+    "repoUrl": "https://github.com/aditibh19/challenge_1b",
+    "description": "Find PDF sections relevant to a reader’s role and task. Sentence embeddings rank passages across the document collection.",
+    "tech": [
+      "Python",
+      "Sentence Transformers",
+      "Docker"
+    ],
+    "image": "/projects/persona.webp",
+    "alt": "Shelves of reference books",
+    "imageType": "Photograph"
+  },
+  {
+    "title": "Prep-AI",
+    "description": "Practice a mock interview, track DSA problems and review a resume in one place.",
+    "tech": [
+      "React",
+      "Node.js",
+      "MongoDB",
+      "Groq"
+    ],
+    "repoUrl": "https://github.com/aditibh19/Prep-Ai",
+    "image": "/projects/prep-ai.png",
+    "liveUrl": "https://prep-ai-frontend-eosin.vercel.app/"
+  },
+  {
+    "title": "Scheduling Algorithm Visualiser",
+    "description": "Enter process arrival and burst times to see how CPU scheduling policies change execution order and waiting time.",
+    "tech": [
+      "React",
+      "JavaScript"
+    ],
+    "repoUrl": "https://github.com/aditibh19/Scheduling-Algo",
+    "image": "/projects/scheduling-processes.webp",
+    "alt": "CPU scheduler showing waiting and terminated processes"
+  },
+  {
+    "title": "SmartRail",
+    "description": "Book or cancel a rail ticket from a C++ console. Text files preserve bookings between sessions.",
+    "tech": [
+      "C++",
+      "File I/O"
+    ],
+    "repoUrl": "https://github.com/aditibh19/SmartRail",
+    "image": "/projects/train.webp",
+    "alt": "Rail transport",
+    "imageType": "Photograph"
+  },
+  {
+    "title": "Snappy",
+    "description": "Choose a contact, exchange private messages and reopen the conversation. MongoDB keeps each pair’s message history in order.",
+    "tech": [
+      "React",
+      "Node.js",
+      "MongoDB",
+      "Socket.IO"
+    ],
+    "repoUrl": "https://github.com/aditibh19/Snappy",
+    "image": "/projects/snappy-home.webp"
+  },
+  {
+    "title": "Support Ticket System",
+    "description": "Submit a support ticket and review its suggested category and priority before sending it to the queue.",
+    "tech": [
+      "Django",
+      "React",
+      "PostgreSQL",
+      "OpenAI GPT-4o-mini"
+    ],
+    "repoUrl": "https://github.com/aditibh19/support-ticket-system",
+    "image": "/projects/tickets.webp"
+  },
+  {
+    "title": "Vera Message Engine",
+    "repoUrl": "https://github.com/aditibh19/vera",
+    "description": "Compose merchant updates from events such as expiring offers. Python templates select the details and adapt the wording to the merchant and language preference.",
+    "tech": [
+      "Python",
+      "FastAPI"
+    ],
+    "image": "/projects/vera.webp",
+    "alt": "Working on a laptop",
+    "imageType": "Photograph"
+  },
+  {
+    "title": "Zerodha Clone",
+    "description": "A responsive study of the layout and typography of Zerodha’s home page.",
+    "tech": [
+      "React",
+      "Vite",
+      "TailwindCSS"
+    ],
+    "repoUrl": "https://github.com/aditibh19/zerodha-clone",
+    "image": "/projects/zerodha-clone.png",
+    "liveUrl": "https://zerodha-clone-henna.vercel.app"
+  }
+]

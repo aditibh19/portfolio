@@ -3,9 +3,11 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { Menu, X } from 'lucide-react';
 
 const navLinks = [
-  { name: 'About',    id: 'about' },
-  { name: 'Skills',   id: 'skills' },
+  { name: 'Home', id: 'hero' },
+  { name: 'About', id: 'about' },
   { name: 'Projects', id: 'projects' },
+  { name: 'Experience', id: 'experience' },
+  { name: 'Tech Stack',   id: 'skills' },
   { name: 'Contact',  id: 'contact' },
 ];
 

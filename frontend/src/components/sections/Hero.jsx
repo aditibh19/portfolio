@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { Github, ArrowDown, Linkedin } from 'lucide-react';
+import { Mail, Code2, ArrowDown, Linkedin } from 'lucide-react';
 
 export default function Hero() {
   const scrollTo = (id) => document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' });
@@ -17,7 +17,7 @@ export default function Hero() {
           initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6, delay: 0.1 }}
           className="text-xs tracking-[0.25em] uppercase text-primary font-medium mb-6"
         >
-          Full-Stack Developer
+          Backend Engineer • Distributed &amp; Scalable Systems • Practical AI Integration
         </motion.p>
 
         <motion.h1
@@ -37,7 +37,7 @@ export default function Hero() {
           initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, delay: 0.45 }}
           className="text-sm md:text-base text-muted-fg max-w-md mx-auto leading-relaxed mb-10 font-light"
         >
-          Building across the full stack — from responsive web apps and microservices to AI-powered tools.
+          I’m a final-year IT undergraduate at JIIT Noida, looking for software development roles.
         </motion.p>
 
         <motion.div
@@ -48,22 +48,26 @@ export default function Hero() {
             onClick={() => scrollTo('projects')}
             className="px-6 py-2.5 rounded-full bg-primary text-primary-fg text-sm font-medium tracking-wide hover:opacity-90 transition-all"
           >
-            View Projects
+            View projects
           </button>
-          <a href="https://github.com/aditibh19" target="_blank" rel="noopener noreferrer"
+          <a href="mailto:bhallaaditi19@gmail.com"
             className="px-6 py-2.5 rounded-full border border-border/60 text-foreground/80 text-sm font-medium hover:text-foreground transition-all flex items-center gap-2">
-            <Github size={14} /> GitHub
+            <Mail size={14} /> Email
           </a>
           <a href="https://www.linkedin.com/in/aditi-bhalla-279a6b291/" target="_blank" rel="noopener noreferrer"
             className="px-6 py-2.5 rounded-full border border-border/60 text-foreground/80 text-sm font-medium hover:text-foreground transition-all flex items-center gap-2">
             <Linkedin size={14} /> LinkedIn
+          </a>
+          <a href="https://leetcode.com/u/aditi_bh19/" target="_blank" rel="noopener noreferrer"
+            className="px-6 py-2.5 rounded-full border border-border/60 text-foreground/80 text-sm font-medium hover:text-foreground transition-all flex items-center gap-2">
+            <Code2 size={14} /> LeetCode
           </a>
         </motion.div>
       </div>
 
       <motion.button
         initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 1.1 }}
-        onClick={() => scrollTo('about')}
+        onClick={() => scrollTo('projects')}
         className="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-1.5 text-muted-fg/50 hover:text-muted-fg transition-colors focus:outline-none"
       >
         <span className="text-[10px] tracking-[0.2em] uppercase font-medium">Scroll</span>
