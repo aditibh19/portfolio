@@ -1,16 +1,5 @@
 [
   {
-    "title": "Road Accident Pattern Discovery",
-    "description": "For this academic team project, I explored UK road accident records and visualized how crashes varied by time, weather and road conditions.",
-    "tech": [
-      "Exploratory data analysis",
-      "Data visualization"
-    ],
-    "image": "/projects/road.webp",
-    "alt": "Driving on the road",
-    "imageType": "Photograph"
-  },
-  {
     "title": "Relay Ambulance Dispatch",
     "description": "Coordinate simulated calls, crews and hospital capacity across four dashboards. Redis prioritizes cardiac cases and claims the nearest available unit within 50 km. Socket.IO streams crew locations to a Leaflet map.",
     "tech": [
@@ -24,7 +13,8 @@
       "Leaflet",
       "Docker Compose"
     ],
-    "image": "/projects/relay.webp"
+    "image": "/projects/relay.webp",
+    "repoUrl": "https://github.com/aditibh19/relay-ambulance-dispatch"
   },
   {
     "title": "AgentCart",
